@@ -1,0 +1,6 @@
+{
+  "name": "SafeScan",
+  "description": "Privacy-preserving vehicle safety system that allows bystanders to report vehicle incidents anonymously using QR codes, categorized via Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
